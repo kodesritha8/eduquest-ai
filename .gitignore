@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+database/learning.db
+chroma_db/
+data/uploaded_pdfs/
+.DS_Store
